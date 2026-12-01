@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy — Dispatch</title>
+  <meta name="description" content="How Dispatch handles your mail and your Google account data.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page doc">
+    <a class="back" href="./"><img src="icon.svg" alt="">Dispatch</a>
+
+    <h1 class="serif">Privacy</h1>
+    <p class="date">Last updated December 1, 2026</p>
+
+    <p>Dispatch is a mail app that runs entirely on your own computer. There is no Dispatch server: your mail travels directly between your computer and your mail provider, and nothing about you or your mail is ever sent to us.</p>
+
+    <h2 class="serif">What Dispatch accesses</h2>
+    <p>When you add an account, Dispatch connects to your provider (Gmail, iCloud or Fastmail) to download your mail, keep folders and read status in sync, and send the messages you write. For a Google account, Dispatch asks for the <code>https://mail.google.com/</code> permission, which it uses only for those things: reading, organizing and sending your own mail through Gmail's IMAP and SMTP servers.</p>
+
+    <h2 class="serif">Where your data lives</h2>
+    <ul>
+      <li>Your mail is stored on your computer, in a folder in your home directory.</li>
+      <li>Passwords and sign-in tokens are kept in your system keyring, never in plain files.</li>
+      <li>Your settings are stored in a local configuration file.</li>
+    </ul>
+    <p>Removing an account deletes its password or token from the keyring. Revoking Dispatch's access in your <a href="https://myaccount.google.com/permissions">Google Account settings</a> stops it from reaching your Gmail at any time.</p>
+
+    <h2 class="serif">What we don't do</h2>
+    <ul>
+      <li>We don't collect, store or see your mail, contacts or account details.</li>
+      <li>We don't use analytics, tracking or advertising of any kind.</li>
+      <li>We don't sell, share or transfer your data to anyone.</li>
+      <li>We don't use your data to train AI or machine learning models.</li>
+    </ul>
+
+    <h2 class="serif">Google user data</h2>
+    <p>Dispatch's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+    <h2 class="serif">Changes and questions</h2>
+    <p>If this policy changes, the new version will be posted here with a new date. Questions are welcome through <a href="https://github.com/gavinomelia">GitHub</a>.</p>
+
+    <footer>
+      <span>Dispatch</span>
+      <nav><a href="./">Home</a><a href="https://github.com/gavinomelia">GitHub</a></nav>
+    </footer>
+  </main>
+</body>
+</html>
